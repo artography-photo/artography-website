@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+._*
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*.txt
+*secret*.txt
+*credentials*.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editor
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
