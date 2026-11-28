@@ -10,3 +10,20 @@
 
 /* V5.3 editorial introductions */
 .editorial-intro h2{max-width:900px;overflow-wrap:break-word}.editorial-intro p:not(.eyebrow){max-width:850px;line-height:1.8;margin:1em 0}.editorial-intro .cta{display:inline-block;margin-top:1em}.editorial-intro>a:not(.cta){display:inline-block;margin-top:0.5em}
+
+/* PATCH 10-A: editorial festival archive, scoped to home archive */
+#archive .archive-editorial{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+#archive .archive-edition{display:flex;flex-direction:column;min-width:0;gap:16px;color:#171717;background:none;padding:0}
+#archive .archive-edition img{display:block;width:100%;height:auto;max-width:100%;background:none}
+#archive .archive-year{display:block;font-size:clamp(64px,10vw,150px);font-weight:800;line-height:.88;letter-spacing:-.075em;margin:10px 0 0}
+#archive .archive-edition--past .archive-year{font-size:clamp(48px,6vw,96px);margin:0 0 4px}
+#archive .archive-theme{font-size:clamp(22px,3vw,40px);font-weight:700;letter-spacing:-.035em;line-height:1.1}
+#archive .archive-edition--past .archive-theme{font-size:clamp(20px,2.2vw,32px)}
+#archive .archive-link{font-size:12px;letter-spacing:.07em;line-height:1.6;overflow-wrap:anywhere}
+#archive .archive-edition:hover .archive-link{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:800px){#archive .archive-editorial{grid-template-columns:1fr;gap:52px}#archive .archive-edition--past{width:min(78%,460px);justify-self:end}#archive .archive-year{font-size:clamp(64px,16vw,120px)}#archive .archive-edition--past .archive-year{font-size:clamp(48px,12vw,84px)}}
+
+/* PATCH 10-B: archive finishing details */
+#archive .archive-edition--past img{width:90%}
+#archive .archive-link{font-size:clamp(14px,1.2vw,17px);font-weight:600;letter-spacing:.035em}
+#archive .archive-arrow{display:inline-block;font-size:1.35em;font-weight:700;line-height:1;vertical-align:-.06em;margin-left:.2em}
