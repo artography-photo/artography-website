@@ -27,3 +27,11 @@
 #archive .archive-edition--past img{width:90%}
 #archive .archive-link{font-size:clamp(14px,1.2vw,17px);font-weight:600;letter-spacing:.035em}
 #archive .archive-arrow{display:inline-block;font-size:1.35em;font-weight:700;line-height:1;vertical-align:-.06em;margin-left:.2em}
+
+/* Bilingual footer staff login: small symbol, accessible touch target */
+footer{position:relative;padding-right:calc(9% + 56px)}
+footer .staff-login-link{position:absolute;right:9%;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #777;border-radius:50%;color:#bbb;transition:color .15s,border-color .15s}
+footer .staff-login-link svg{display:block;width:12px;height:12px;flex:none}
+footer .staff-login-link:hover{color:#fff;border-color:#fff}
+footer .staff-login-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:480px){footer{padding-right:80px}footer .staff-login-link{right:20px}}
