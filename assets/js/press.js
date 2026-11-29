@@ -6,7 +6,7 @@
     empty: ko ? '등록된 언론보도 자료가 아직 없습니다.' : 'Press coverage will appear here as it is published.',
     noResult: ko ? '선택한 조건에 해당하는 자료가 없습니다.' : 'No records match these filters.',
     error: ko ? '자료 목록을 불러오지 못했습니다. 잠시 후 다시 확인해 주세요.' : 'Unable to load press records. Please try again later.',
-    news: ko ? '언론보도' : 'Coverage',
+    news: ko ? '언론보도' : 'Press Coverage',
     release: ko ? '보도자료' : 'Press release',
     article: ko ? '원문 보기 ↗' : 'Read article ↗',
     pdf: ko ? 'PDF 보기 ↗' : 'View PDF ↗',
@@ -42,7 +42,7 @@
     for(const item of filtered){
       const row=el('article','press-item');
       const dateLabel=item.date || item.year;const time=el('time','',dateLabel);if(item.date)time.dateTime=item.date;row.append(time);
-      const body=el('div');body.append(el('span','press-kind',item.type==='release'?messages.release:messages.news));
+      const body=el('div');const kindLabel=el('span','press-kind',item.type==='release'?messages.release:messages.news);if(!ko){kindLabel.setAttribute('translate','no');kindLabel.classList.add('notranslate');}body.append(kindLabel);
       body.append(el('h2','',ko?(item.title_ko||item.title_en):(item.title_en||item.title_ko)));
       body.append(el('p','press-byline',[item.outlet, item.author].filter(Boolean).join(' · ')));
       const summary=ko?(item.summary_ko||item.summary_en):(item.summary_en||item.summary_ko);
