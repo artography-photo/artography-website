@@ -1,4 +1,31 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "2026-hidomin-731488",
+      "date": "2026-11-29",
+      "type": "coverage",
+      "outlet": "경북도민일보",
+      "author": "",
+      "title_ko": "세계 33개국 사진작가 대구 집결…아르토그라피 포토페스티벌 막오른다",
+      "title_en": "Photographers from 33 Countries Gather in Daegu for the ARTOGRAPHY Photo Festival",
+      "summary_ko": "12월 1일부터 31일까지 대구 6개 공간에서 개최되는 제2회 아르토그라피 포토페스티벌을 소개한 기사입니다. 33개국 87명의 사진가와 125점의 작품을 조명합니다.",
+      "summary_en": "Coverage of the second ARTOGRAPHY Photo Festival, held across six venues in Daegu from December 1 to 31, featuring 87 photographers from 33 countries and 125 works.",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=731488",
+      "pdf": ""
+    },
+    {
+      "id": "2026-imaeil-20261127",
+      "date": "2026-11-27",
+      "type": "coverage",
+      "outlet": "매일신문",
+      "author": "이연정",
+      "title_ko": "프레임에 담긴 순간들…제2회 아르토그라피 포토페스티벌 개최",
+      "title_en": "Framed Moments: The Second ARTOGRAPHY Photo Festival Opens in Daegu",
+      "summary_ko": "대구 6개 복합문화공간에서 열리는 2026년 전시의 주제 ‘Framed Moments’와 33개국 87명 작가, 125점 출품을 소개한 기사입니다.",
+      "summary_en": "A feature on the 2026 festival theme “Framed Moments” and its exhibition of 125 photographs by 87 artists from 33 countries across six venues in Daegu.",
+      "url": "https://www.imaeil.com/page/view/2026112717463788344",
+      "pdf": ""
+    }
+  ]
 }
