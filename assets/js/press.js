@@ -41,7 +41,7 @@
     if(!filtered.length){list.append(el('p','press-empty',all.length?messages.noResult:messages.empty));return;}
     for(const item of filtered){
       const row=el('article','press-item');
-      const dateLabel=item.date || (ko ? (item.year+'년 · 보도일 확인 중') : (item.year+' · Date unverified'));const time=el('time','',dateLabel);if(item.date)time.dateTime=item.date;row.append(time);
+      const dateLabel=item.date || item.year;const time=el('time','',dateLabel);if(item.date)time.dateTime=item.date;row.append(time);
       const body=el('div');body.append(el('span','press-kind',item.type==='release'?messages.release:messages.news));
       body.append(el('h2','',ko?(item.title_ko||item.title_en):(item.title_en||item.title_ko)));
       body.append(el('p','press-byline',[item.outlet, item.author].filter(Boolean).join(' · ')));
