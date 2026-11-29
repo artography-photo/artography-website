@@ -66,3 +66,11 @@ footer .staff-login-link:focus-visible{outline:3px solid #fff;outline-offset:3px
 .press-empty{color:#777;padding:70px 10px;text-align:center;line-height:1.9}
 .press-note{border-top:1px solid #ddd;padding-top:24px;margin-top:55px;font-size:12px;color:#777;line-height:1.8}
 @media(max-width:700px){.press-hero{padding-top:65px}.press-main{padding-top:38px}.press-item{grid-template-columns:1fr;gap:7px}.press-links{justify-content:flex-start;margin-top:7px}.press-count{margin-left:0;width:100%}}
+
+/* ARTOGRAPHY official brand identity v1 */
+.top .brand{display:inline-flex;align-items:center;gap:10px;min-width:0;flex-shrink:0}
+.top .brand .brand-mark{display:block;width:46px;height:46px;object-fit:contain;flex:none;background:#000}
+.top .brand .brand-wordmark{display:inline-block;white-space:nowrap;font-size:20px;font-weight:800;letter-spacing:-.035em;line-height:1.15}
+@media(max-width:800px){.top .brand{gap:7px}.top .brand .brand-mark{width:36px;height:36px}.top .brand .brand-wordmark{font-size:16px}}
+@media(max-width:480px){.top .brand{gap:5px}.top .brand .brand-mark{width:34px;height:34px}.top .brand .brand-wordmark{font-size:14px}}
+@media(max-width:350px){.top .brand .brand-wordmark{display:none}}
