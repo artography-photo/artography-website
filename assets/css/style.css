@@ -35,3 +35,10 @@ footer .staff-login-link svg{display:block;width:12px;height:12px;flex:none}
 footer .staff-login-link:hover{color:#fff;border-color:#fff}
 footer .staff-login-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:480px){footer{padding-right:80px}footer .staff-login-link{right:20px}}
+
+/* Accessible bilingual header staff login (footer link stays unchanged) */
+.top .header-staff-login{display:flex;flex:none;align-items:center;justify-content:center;width:44px;height:44px;margin-left:8px;border:1px solid #c8c8c8;border-radius:50%;color:#666;transition:color .15s,border-color .15s}
+.top .header-staff-login svg{display:block;width:12px;height:12px;flex:none}
+.top .header-staff-login:hover{color:#111;border-color:#555}
+.top .header-staff-login:focus-visible{outline:3px solid #444;outline-offset:3px}
+@media(max-width:480px){.top{padding-left:3%;padding-right:3%}.top .brand{font-size:17px}.top .language-switch{margin-left:4px;padding:7px 6px;font-size:10px}.top .header-staff-login{margin-left:4px;width:44px;height:44px}}
