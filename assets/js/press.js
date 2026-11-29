@@ -35,13 +35,13 @@
   const el = (tag, cls, value) => { const node=document.createElement(tag); if(cls)node.className=cls; if(value != null)node.textContent=value; return node; };
   function render() {
     const year=years.value, kind=type.value;
-    const filtered=all.filter(x=>(year==='all'||x.date.slice(0,4)===year)&&(kind==='all'||x.type===kind));
+    const filtered=all.filter(x=>(year==='all'||(x.year||x.date.slice(0,4))===year)&&(kind==='all'||x.type===kind));
     count.textContent=String(filtered.length)+(ko?'건':' items');
     list.replaceChildren();
     if(!filtered.length){list.append(el('p','press-empty',all.length?messages.noResult:messages.empty));return;}
     for(const item of filtered){
       const row=el('article','press-item');
-      const time=el('time','',item.date);time.dateTime=item.date;row.append(time);
+      const dateLabel=item.date || (ko ? (item.year+'년 · 보도일 확인 중') : (item.year+' · Date unverified'));const time=el('time','',dateLabel);if(item.date)time.dateTime=item.date;row.append(time);
       const body=el('div');body.append(el('span','press-kind',item.type==='release'?messages.release:messages.news));
       body.append(el('h2','',ko?(item.title_ko||item.title_en):(item.title_en||item.title_ko)));
       body.append(el('p','press-byline',[item.outlet, item.author].filter(Boolean).join(' · ')));
@@ -55,9 +55,9 @@
     }
   }
   fetch(dataUrl,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(data=>{
-    all=(Array.isArray(data.items)?data.items:[]).filter(x=>x&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&['coverage','release'].includes(x.type)&&(x.title_ko||x.title_en));
-    all.sort((a,b)=>b.date.localeCompare(a.date));
-    const available=[...new Set(all.map(x=>x.date.slice(0,4)))].sort((a,b)=>b.localeCompare(a));
+    all=(Array.isArray(data.items)?data.items:[]).filter(x=>x&&( /^\d{4}-\d{2}-\d{2}$/.test(x.date) || (!x.date && /^\d{4}$/.test(x.year)) )&&['coverage','release'].includes(x.type)&&(x.title_ko||x.title_en));
+    all.sort((a,b)=>(b.date||b.year+'-00-00').localeCompare(a.date||a.year+'-00-00'));
+    const available=[...new Set(all.map(x=>x.year||x.date.slice(0,4)))].sort((a,b)=>b.localeCompare(a));
     for(const y of available){const option=el('option','',y);option.value=y;years.append(option);}
     years.addEventListener('change',render);type.addEventListener('change',render);render();
   }).catch(()=>{list.replaceChildren(el('p','press-empty',messages.error));});
