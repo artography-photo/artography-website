@@ -42,3 +42,27 @@ footer .staff-login-link:focus-visible{outline:3px solid #fff;outline-offset:3px
 .top .header-staff-login:hover{color:#111;border-color:#555}
 .top .header-staff-login:focus-visible{outline:3px solid #444;outline-offset:3px}
 @media(max-width:480px){.top{padding-left:3%;padding-right:3%}.top .brand{font-size:17px}.top .language-switch{margin-left:4px;padding:7px 6px;font-size:10px}.top .header-staff-login{margin-left:4px;width:44px;height:44px}}
+
+/* Press & media archive */
+.press-hero{background:#171717;color:#fff;padding:90px max(7%,24px) 75px}
+.press-hero .eyebrow{color:#aaa}
+.press-hero h1{font-size:clamp(42px,7vw,94px);line-height:1;letter-spacing:-.055em;margin:24px 0}
+.press-hero p:last-child{max-width:700px;color:#c9c9c9;line-height:1.8;font-size:15px}
+.press-main{padding:62px max(7%,24px) 105px;max-width:1440px;margin:auto}
+.press-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:38px}
+.press-controls label{font-size:12px;color:#555;font-weight:700;letter-spacing:.06em}
+.press-controls select{font:inherit;background:white;border:1px solid #bbb;padding:12px 32px 12px 13px;min-height:44px;color:#222}
+.press-count{margin-left:auto;color:#777;font-size:12px}
+.press-list{border-top:2px solid #171717}
+.press-item{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:26px;align-items:start;padding:27px 0;border-bottom:1px solid #dedede}
+.press-item time{color:#777;font-size:13px;padding-top:6px}
+.press-item h2{font-size:clamp(19px,2.3vw,27px);line-height:1.35;letter-spacing:-.03em;margin:7px 0 8px;word-break:keep-all}
+.press-item p{font-size:14px;line-height:1.7;color:#666;max-width:850px;margin:6px 0}
+.press-byline{font-size:12px!important;letter-spacing:.02em;color:#777!important}
+.press-kind{display:inline-block;border:1px solid #bbb;padding:3px 8px;font-size:10px;letter-spacing:.04em;color:#555}
+.press-links{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end}
+.press-links a{border:1px solid #aaa;padding:10px 12px;font-size:12px;white-space:nowrap;transition:background .2s}
+.press-links a:hover,.press-links a:focus-visible{background:#222;color:#fff}
+.press-empty{color:#777;padding:70px 10px;text-align:center;line-height:1.9}
+.press-note{border-top:1px solid #ddd;padding-top:24px;margin-top:55px;font-size:12px;color:#777;line-height:1.8}
+@media(max-width:700px){.press-hero{padding-top:65px}.press-main{padding-top:38px}.press-item{grid-template-columns:1fr;gap:7px}.press-links{justify-content:flex-start;margin-top:7px}.press-count{margin-left:0;width:100%}}
