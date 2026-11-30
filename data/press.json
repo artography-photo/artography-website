@@ -2,6 +2,46 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "2026-hidomin-print-20261130-p13",
+      "date": "2026-11-30",
+      "type": "coverage",
+      "outlet": "경북도민일보 (2026.11.30 지면 13면)",
+      "author": "",
+      "title_ko": "경북도민일보 11월 30일자 13면 — 아르토그라피 포토페스티벌 지면 보도",
+      "title_en": "Kyungbuk Domin Ilbo — Nov 30 Print Edition, Page 13",
+      "summary_ko": "2026년 11월 30일자 경북도민일보 13면 지면 보기 링크입니다. 지면의 정확한 기사 표제는 별도 확인이 필요합니다.",
+      "summary_en": "Link to page 13 of the November 30, 2026 print edition of Kyungbuk Domin Ilbo. The printed headline has not been independently verified.",
+      "url": "https://www.hidomin.com/pdf/php/check.php?category=&y=2026&m=11&d=30&page=13&hosu=0",
+      "pdf": ""
+    },
+    {
+      "id": "2026-news1-6367208",
+      "date": "2026-11-29",
+      "type": "coverage",
+      "outlet": "뉴스1",
+      "author": "김대벽",
+      "title_ko": "12월 대구 도심 6곳서 사진축제…33개국 87명 작품 전시",
+      "title_en": "Photo Festival Across Six Daegu Venues in December, Featuring Artists from 33 Countries",
+      "summary_ko": "뉴스1은 12월 1일부터 31일까지 대구 도심 6개 공간에서 개최되는 제2회 아르토그라피 포토페스티벌과 33개국 87명의 사진가, 출품작 125점을 소개했습니다.",
+      "summary_en": "News1 reports on the second ARTOGRAPHY Photo Festival, held December 1–31 across six venues in Daegu, featuring 125 works by 87 photographers from 33 countries.",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6367208",
+      "pdf": ""
+    },
+    {
+      "id": "2026-dgmbc-876067",
+      "year": "2026",
+      "date": "",
+      "type": "coverage",
+      "outlet": "대구MBC",
+      "author": "",
+      "title_ko": "대구MBC | 2026 아르토그라피 포토페스티벌 관련 보도",
+      "title_en": "Daegu MBC | Coverage of the 2026 ARTOGRAPHY Photo Festival",
+      "summary_ko": "대구MBC 보도 원문 링크입니다. 정확한 기사 제목과 보도일은 추가 확인 후 반영합니다.",
+      "summary_en": "Link to Daegu MBC coverage. The exact headline and publication date are pending verification.",
+      "url": "https://dgmbc.com/NewsArticle/876067",
+      "pdf": ""
+    },
+    {
       "id": "2026-hidomin-731488",
       "date": "2026-11-29",
       "type": "coverage",
