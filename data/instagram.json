@@ -2,6 +2,26 @@
   "schema_version": 1,
   "posts": [
     {
+      "id": "18136833334752340",
+      "media_type": "IMAGE",
+      "caption": "This photo was taken by @_koji_yanagi_\n\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
+      "permalink": "https://www.instagram.com/p/DgqxEDohSoh/",
+      "timestamp": "2026-12-08T00:56:12+0000",
+      "image": "assets/images/instagram/18136833334752340.webp",
+      "width": 782,
+      "height": 515
+    },
+    {
+      "id": "18099332546669788",
+      "media_type": "IMAGE",
+      "caption": "This photo was taken by @jerdemars\n\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
+      "permalink": "https://www.instagram.com/p/Dgqw69NhEHO/",
+      "timestamp": "2026-12-08T00:54:56+0000",
+      "image": "assets/images/instagram/18099332546669788.webp",
+      "width": 862,
+      "height": 652
+    },
+    {
       "id": "18152359708570883",
       "media_type": "IMAGE",
       "caption": "This photo was taken by @michaelerimo\n\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
@@ -130,26 +150,6 @@
       "image": "assets/images/instagram/18030386567880889.webp",
       "width": 899,
       "height": 1080
-    },
-    {
-      "id": "18143933299622864",
-      "media_type": "IMAGE",
-      "caption": "This photo was taken by @hiroshi_mizutani_060\n\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
-      "permalink": "https://www.instagram.com/p/DgMlhtBB_fa/",
-      "timestamp": "2026-11-26T07:38:09+0000",
-      "image": "assets/images/instagram/18143933299622864.webp",
-      "width": 934,
-      "height": 1080
-    },
-    {
-      "id": "18102261995229828",
-      "media_type": "CAROUSEL_ALBUM",
-      "caption": "ARTOGRAPHY PHOTO FESTIVAL 2026\n-FRAMED MOMENTS\n\nCelebrating the meeting of art and photography, ARTOGRAPHY PHOTO FESTIVAL 2026 returns to Daegu, South Korea, following its first edition last year.\n\nFrom December 1 to 31, the 2nd ARTOGRAPHY PHOTO FESTIVAL will take place across six unique cultural spaces throughout the city, bringing together diverse perspectives and stories from around the world.\n\nThis year’s theme, “FRAMED MOMENTS,” celebrates those fleeting moments in everyday life that we often overlook — a witty perspective captured through the lens, an unfamiliar landscape we’d love to share, and the subtle visual beauty created through the art of framing.\n\nFeaturing more than 120 photographs by over 90 photographers from around the world, all submitted through Instagram, the festival brings together a rich collection of moments, experiences, and personal perspectives on life.\n\nTo all the photographers joining us in this exhibition, we extend our deepest gratitude and heartfelt admiration.\n\nDECEMBER 1 – 31, 2026\nDAEGU, SOUTH KOREA\n\n#ARTOGRAPHY #ARTOGRAPHYPHOTOFESTIVAL",
-      "permalink": "https://www.instagram.com/p/DgIKBRFn2aa/",
-      "timestamp": "2026-11-24T14:20:47+0000",
-      "image": "assets/images/instagram/18102261995229828.webp",
-      "width": 1080,
-      "height": 764
     }
   ]
 }
