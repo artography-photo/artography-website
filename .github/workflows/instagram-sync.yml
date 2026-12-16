@@ -11,6 +11,7 @@ on:
       - 'archive/**'
       - 'exhibition/**'
       - 'wedding/**'
+      - 'wedding/**'
       - 'assets/**'
       - 'data/**'
       - 'scripts/**'
@@ -72,7 +73,7 @@ jobs:
         if: steps.commit.outputs.publish == 'true'
         run: |
           mkdir -p "$RUNNER_TEMP/public-site"
-          git archive HEAD index.html ko archive exhibition assets data wedding | tar -x -C "$RUNNER_TEMP/public-site"
+          git archive HEAD index.html ko archive exhibition assets data wedding wedding | tar -x -C "$RUNNER_TEMP/public-site"
       - uses: actions/upload-pages-artifact@v3
         if: steps.commit.outputs.publish == 'true'
         with:
