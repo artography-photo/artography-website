@@ -77,7 +77,7 @@
   }
   fetch(dataUrl,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(data=>{
     all=(Array.isArray(data.items)?data.items:[]).filter(x=>x&&( /^\d{4}-\d{2}-\d{2}$/.test(x.date) || (!x.date && /^\d{4}$/.test(x.year)) )&&['coverage','release'].includes(x.type)&&(x.title_ko||x.title_en));
-    all.sort((a,b)=>(b.date||b.year+'-00-00').localeCompare(a.date||a.year+'-00-00'));
+    all.sort((a,b)=>Number(b.featured===true)-Number(a.featured===true)||(b.date||b.year+'-00-00').localeCompare(a.date||a.year+'-00-00'));
     const available=[...new Set(all.map(x=>x.year||x.date.slice(0,4)))].sort((a,b)=>b.localeCompare(a));
     for(const y of available){const option=el('option','',y);option.value=y;years.append(option);}
     years.addEventListener('change',render);type.addEventListener('change',render);render();
