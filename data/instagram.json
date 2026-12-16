@@ -2,6 +2,16 @@
   "schema_version": 1,
   "posts": [
     {
+      "id": "18142180501642925",
+      "media_type": "IMAGE",
+      "caption": "This photo was taken by @f15cz\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
+      "permalink": "https://www.instagram.com/p/Dg_vZyJBfKF/",
+      "timestamp": "2026-12-16T04:25:47+0000",
+      "image": "assets/images/instagram/18142180501642925.webp",
+      "width": 1080,
+      "height": 700
+    },
+    {
       "id": "17916033033571417",
       "media_type": "IMAGE",
       "caption": "This photo was taken by @kaja_potok\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
@@ -140,16 +150,6 @@
       "image": "assets/images/instagram/17995991736077897.webp",
       "width": 1080,
       "height": 719
-    },
-    {
-      "id": "18136833334752340",
-      "media_type": "IMAGE",
-      "caption": "This photo was taken by @_koji_yanagi_\n\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
-      "permalink": "https://www.instagram.com/p/DgqxEDohSoh/",
-      "timestamp": "2026-12-08T00:56:12+0000",
-      "image": "assets/images/instagram/18136833334752340.webp",
-      "width": 782,
-      "height": 515
     }
   ]
 }
