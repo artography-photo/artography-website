@@ -74,3 +74,11 @@ footer .staff-login-link:focus-visible{outline:3px solid #fff;outline-offset:3px
 @media(max-width:800px){.top .brand{gap:7px}.top .brand .brand-mark{width:36px;height:36px}.top .brand .brand-wordmark{font-size:16px}}
 @media(max-width:480px){.top .brand{gap:5px}.top .brand .brand-mark{width:34px;height:34px}.top .brand .brand-wordmark{font-size:14px}}
 @media(max-width:350px){.top .brand .brand-wordmark{display:none}}
+
+/* Optional YouTube preview: player loads only after user click */
+.press-video{position:relative;max-width:620px;aspect-ratio:16/9;margin:18px 0 4px;background:#111;overflow:hidden}
+.press-video-play{display:block;position:relative;width:100%;height:100%;border:0;padding:0;background:#111;cursor:pointer}
+.press-video-thumbnail{display:block;width:100%;height:100%;object-fit:cover}
+.press-video-icon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:46px;border-radius:14px;background:#d82424;color:#fff;display:grid;place-items:center;font-size:23px;box-shadow:0 3px 18px #0005}
+.press-video-play:hover .press-video-icon,.press-video-play:focus-visible .press-video-icon{background:#f03434}
+.press-video iframe{display:block;width:100%;height:100%;border:0}

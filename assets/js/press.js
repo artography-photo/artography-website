@@ -46,7 +46,28 @@
       body.append(el('h2','',ko?(item.title_ko||item.title_en):(item.title_en||item.title_ko)));
       body.append(el('p','press-byline',[item.outlet, item.author].filter(Boolean).join(' · ')));
       const summary=ko?(item.summary_ko||item.summary_en):(item.summary_en||item.summary_ko);
-      if(summary) body.append(el('p','',summary));row.append(body);
+      if(summary) body.append(el('p','',summary));
+      const videoId=item.video_youtube_id;
+      if(typeof videoId==='string' && /^[A-Za-z0-9_-]{11}$/.test(videoId)){
+        const player=el('div','press-video');
+        const play=el('button','press-video-play');play.type='button';
+        play.setAttribute('aria-label',ko?'대구MBC 문화요 영상 재생':'Play Daegu MBC Munhwayo video');
+        const thumb=el('img','press-video-thumbnail');
+        thumb.src=`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+        thumb.alt=ko?'방송 영상 미리보기':'Video preview';thumb.loading='lazy';
+        const symbol=el('span','press-video-icon','▶');symbol.setAttribute('aria-hidden','true');
+        play.append(thumb,symbol);
+        play.addEventListener('click',()=>{
+          const iframe=document.createElement('iframe');
+          iframe.src=`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1`;
+          iframe.title=ko?'대구MBC 문화요 방송 영상':'Daegu MBC Munhwayo video';
+          iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.allowFullscreen=true; iframe.referrerPolicy='strict-origin-when-cross-origin';
+          player.replaceChildren(iframe);
+        });
+        player.append(play);body.append(player);
+      }
+      row.append(body);
       const links=el('div','press-links');
       const article=externalLink(item.url); const pdf=pdfLink(item.pdf);
       if(article){const a=el('a','',messages.article);a.href=article;a.target='_blank';a.rel='noopener noreferrer';links.append(a);}

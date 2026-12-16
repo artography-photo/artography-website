@@ -2,6 +2,21 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "2026-dgmbc-munhwayo-artography-video",
+      "year": "2026",
+      "date": "",
+      "type": "coverage",
+      "outlet": "대구MBC · 문화요",
+      "author": "",
+      "title_ko": "대구MBC 〈문화요〉 — 2026 아르토그라피 포토 페스티벌",
+      "title_en": "Daegu MBC Munhwayo — 2026 ARTOGRAPHY Photo Festival",
+      "summary_ko": "대구MBC 문화예술 프로그램 〈문화요〉에서 2026 제2회 아르토그라피 포토 페스티벌을 소개한 방송 영상입니다. 대구 6개 전시 공간에서 열리는 국제 사진 축제를 영상으로 만나보세요.",
+      "summary_en": "Daegu MBC’s arts and culture program Munhwayo features the second ARTOGRAPHY Photo Festival in 2026, presenting an international photography exhibition across six venues in Daegu.",
+      "url": "https://www.youtube.com/watch?v=b0cctYyfCkM",
+      "video_youtube_id": "b0cctYyfCkM",
+      "pdf": ""
+    },
+    {
       "id": "2026-hidomin-print-20261130-p13",
       "date": "2026-11-30",
       "type": "coverage",
