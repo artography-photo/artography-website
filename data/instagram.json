@@ -2,6 +2,26 @@
   "schema_version": 1,
   "posts": [
     {
+      "id": "17928573636222017",
+      "media_type": "IMAGE",
+      "caption": "This photo was taken by @ja_suk_s\n\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
+      "permalink": "https://www.instagram.com/p/Dhkug5TB2Y5/",
+      "timestamp": "2026-12-30T13:09:51+0000",
+      "image": "assets/images/instagram/17928573636222017.webp",
+      "width": 1080,
+      "height": 809
+    },
+    {
+      "id": "18137147053914217",
+      "media_type": "IMAGE",
+      "caption": "This photo was taken by @dimitraps_photography\n\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
+      "permalink": "https://www.instagram.com/p/DhkuVjQhGik/",
+      "timestamp": "2026-12-30T13:08:18+0000",
+      "image": "assets/images/instagram/18137147053914217.webp",
+      "width": 1080,
+      "height": 776
+    },
+    {
       "id": "18047617298846591",
       "media_type": "IMAGE",
       "caption": "Each month, Artography selects two outstanding works from our featured photos for the Artography Monthly Awards.\nTag your work with #artography.mif for a chance to be selected @victorshohet\n\n#photoawards #artograpahyawards",
@@ -130,26 +150,6 @@
       "image": "assets/images/instagram/17952642213363041.webp",
       "width": 1080,
       "height": 715
-    },
-    {
-      "id": "18115554791212916",
-      "media_type": "IMAGE",
-      "caption": "This photo was taken by @jbbocchio\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
-      "permalink": "https://www.instagram.com/p/DhHOBOHIeO3/",
-      "timestamp": "2026-12-19T02:08:00+0000",
-      "image": "assets/images/instagram/18115554791212916.webp",
-      "width": 1080,
-      "height": 730
-    },
-    {
-      "id": "18186682234442555",
-      "media_type": "IMAGE",
-      "caption": "This photo was taken by @jinagada.pic\nTag your photo #artographymif\nYou’ll have a chance to be featured!\n—\n#artographymif",
-      "permalink": "https://www.instagram.com/p/DhHN1_PI-M1/",
-      "timestamp": "2026-12-19T02:06:27+0000",
-      "image": "assets/images/instagram/18186682234442555.webp",
-      "width": 869,
-      "height": 1080
     }
   ]
 }
